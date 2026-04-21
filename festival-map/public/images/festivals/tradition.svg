@@ -1,0 +1,16 @@
+<svg width="1200" height="800" viewBox="0 0 1200 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="800" rx="40" fill="#FDE68A"/>
+  <rect x="40" y="40" width="1120" height="720" rx="32" fill="url(#paint0_linear_4_2)"/>
+  <circle cx="934" cy="178" r="98" fill="#FB7185" fill-opacity="0.26"/>
+  <circle cx="214" cy="584" r="128" fill="#F59E0B" fill-opacity="0.26"/>
+  <path d="M0 610C188 530 328 518 498 538C717 564 904 648 1200 594V800H0V610Z" fill="#FFF7ED" fill-opacity="0.92"/>
+  <text x="96" y="168" fill="#9A3412" font-size="42" font-family="sans-serif" font-weight="700">Festival Map Korea</text>
+  <text x="96" y="240" fill="#7C2D12" font-size="84" font-family="sans-serif" font-weight="700">전통문화축제</text>
+  <text x="96" y="324" fill="#C2410C" font-size="34" font-family="sans-serif">야행 · 퍼레이드 · 지역문화</text>
+  <defs>
+    <linearGradient id="paint0_linear_4_2" x1="62" y1="62" x2="1108" y2="748" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFF7ED"/>
+      <stop offset="1" stop-color="#F59E0B"/>
+    </linearGradient>
+  </defs>
+</svg>

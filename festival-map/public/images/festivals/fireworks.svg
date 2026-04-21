@@ -1,0 +1,20 @@
+<svg width="1200" height="800" viewBox="0 0 1200 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="800" rx="40" fill="#DBEAFE"/>
+  <rect x="40" y="40" width="1120" height="720" rx="32" fill="url(#paint0_linear_6_2)"/>
+  <circle cx="280" cy="204" r="12" fill="#FDE047"/>
+  <circle cx="280" cy="204" r="92" stroke="#FDE047" stroke-opacity="0.34" stroke-width="8"/>
+  <circle cx="904" cy="230" r="12" fill="#FB7185"/>
+  <circle cx="904" cy="230" r="108" stroke="#FB7185" stroke-opacity="0.32" stroke-width="8"/>
+  <circle cx="652" cy="146" r="10" fill="#A5F3FC"/>
+  <circle cx="652" cy="146" r="74" stroke="#A5F3FC" stroke-opacity="0.3" stroke-width="8"/>
+  <path d="M0 630C188 542 362 496 548 514C804 540 994 658 1200 592V800H0V630Z" fill="#E0F2FE" fill-opacity="0.9"/>
+  <text x="96" y="168" fill="#1E3A8A" font-size="42" font-family="sans-serif" font-weight="700">Festival Map Korea</text>
+  <text x="96" y="240" fill="#172554" font-size="92" font-family="sans-serif" font-weight="700">불꽃축제</text>
+  <text x="96" y="324" fill="#1D4ED8" font-size="34" font-family="sans-serif">바다 · 야경 · 라이트 쇼</text>
+  <defs>
+    <linearGradient id="paint0_linear_6_2" x1="38" y1="40" x2="1124" y2="760" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0F172A"/>
+      <stop offset="1" stop-color="#2563EB"/>
+    </linearGradient>
+  </defs>
+</svg>
